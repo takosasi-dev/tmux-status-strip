@@ -1,6 +1,6 @@
-<img src="docs/icon.svg" width="96" alt="StatusStrip のアイコン">
-
 # tmux(StatusStrip)
+
+![StatusStrip の見出し。端末の画面の下の色の帯と、手前に大きく抜き出した帯(色の区切りと小さな棒の計器)](docs/hero.png)
 
 tmux の下の帯(`status-right` など)に、CPU・メモリ・ディスク・GitHub Actions の結果・天気などを
 1行で出すコマンドです。tmux の `#(statusstrip)` から呼ばれるたびに1行を出して終わります(常駐しません)。
